@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Fundamentos Web</title>
+
+<style>
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: white;
+}
+
+/*header*/
+
+header {
+    background: #1e293b;
+    padding: 20px;
+    text-align: center;
+}
+
+
+main {
+    padding: 20px;
+}
+
+/* cards */
+.card {
+    background: #1e293b;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+}
+
+/* butao */
+button {
+    background: #38bdf8;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: #0ea5e9;
+}
+</style>
+
+<script>
+
+function mostrarMensagem() {
+    alert("Isso é UX: interação com o usuário!");
+}
+</script>
+
+</head>
+
+<body>
+
+
+
+<header>
+    <h1>Fundamentos do Desenvolvimento Web</h1>
+    <p>HTML, CSS e UI/UX</p>
+</header>
+
+<main>
+
+    <div class="card">
+        <h2>HTML</h2>
+        <p>Responsável pela estrutura do site (títulos, textos, botões).</p>
+    </div>
+
+    <div class="card">
+        <h2>CSS</h2>
+        <p>Responsável pelo design: cores, layout e aparência.</p>
+    </div>
+
+    <div class="card">
+        <h2>UI/UX</h2>
+        <p>UI é a interface visual. UX é a experiência do usuário.</p>
+        
+        <button onclick="mostrarMensagem()">Testar interação</button>
+    </div>
+
+</main>
+
+</body>
+</html>
